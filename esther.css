@@ -1,0 +1,143 @@
+:root {
+  --azul-topo: #9fd5fb;
+  --rosa-menu: #fdc3dc;
+  --fundo: #fdeeee;
+  --cinza-nome: #e6e6e6;
+  --azul-pata: #123f94;
+  --branco: #ffffff;
+  --texto: #222222;
+ 
+  --fonte-titulo: "Fredoka", "Trebuchet MS", sans-serif;
+  --fonte-texto: "Courier Prime", "Courier New", monospace;
+}
+
+.destaques {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  max-width: 1016px;
+  margin: 0 auto;
+  padding: 100px 16px 200px;
+  overflow: hidden;
+}
+.destaque-titulo {
+  margin: 0 0 30px;
+  font-family: var(--fonte-titulo);
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: 0.55em;
+  text-align: center;
+  text-transform: uppercase;
+  color: var(--azul-topo);
+}
+ 
+.banner {
+  position: relative;
+  margin: 0;
+  aspect-ratio: 7 / 4;
+  overflow: hidden;
+  background: var(--branco);
+}
+ 
+.banner img { width: 100%; height: 100%; object-fit: cover; }
+ 
+.banner-seta {
+  position: absolute;
+  top: 50%;
+  width: 44px;
+  height: 56px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+ 
+.banner-seta svg {
+  width: 100%;
+  height: 100%;
+  fill: rgba(255, 255, 255, 0.35);
+  stroke: var(--branco);
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+}
+ 
+.banner-seta:hover svg { fill: rgba(255, 255, 255, 0.6); }
+.banner-seta.anterior { left: 8px; }
+.banner-seta.proximo { right: 8px; }
+ 
+.destaques .trilha { right: 0; bottom: 40px; }
+
+/* ANIMAIS PEQUENOS */
+
+.vitrine {
+  position: relative;
+  max-width: 1016px;
+  margin: 0 auto;
+  padding: 44px 16px 230px;
+  background: var(--fundo);
+  overflow: hidden;
+}
+ 
+.produtos {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+  align-items: start;
+}
+ 
+.produto {
+  display: flex;
+  flex-direction: column;
+  background: var(--branco);
+}
+ 
+.produto-foto {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 184px;
+  background: var(--branco);
+}
+ 
+.produto-foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+ 
+.produto-nome {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  margin: 0;
+  padding: 4px 8px;
+  background: var(--cinza-nome);
+  font-family: var(--fonte-texto);
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.25;
+  text-align: center;
+}
+ 
+.produto-botao {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 10px 8px;
+  border: 0;
+  background: var(--azul-topo);
+  color: var(--branco);
+  font-family: var(--fonte-texto);
+  font-size: 0.78rem;
+  letter-spacing: 1px;
+  line-height: 1.2;
+  text-align: center;
+  cursor: pointer;
+}
+ 
+.produto-botao:hover { background: #86c7f3; }/*  */
